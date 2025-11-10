@@ -1,0 +1,65 @@
+# ===============================
+# 🔧 Node Modules (both frontend & backend)
+# ===============================
+node_modules/
+ecommerce-frontend/node_modules/
+ecommerce-backend/node_modules/
+
+# ===============================
+# 🔐 Environment files
+# ===============================
+.env
+ecommerce-frontend/.env
+ecommerce-backend/.env
+
+# ===============================
+# ⚙️ Build / Output folders
+# ===============================
+dist/
+build/
+ecommerce-frontend/dist/
+ecommerce-backend/dist/
+
+# ===============================
+# 🧰 Logs and debug files
+# ===============================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===============================
+# 🧠 System / IDE specific
+# ===============================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ===============================
+# 🧾 Test and coverage
+# ===============================
+coverage/
+*.lcov
+
+# ===============================
+# 🔄 Cache / temp
+# ===============================
+*.cache
+*.tmp
+*.swp
+
+# ===============================
+# 📦 Miscellaneous
+# ===============================
+*.pid
+*.seed
+*.pid.lock
+
+# ===============================
+# 🖼️ Optional local uploads (if any)
+# ===============================
+ecommerce-backend/uploads/
+ecommerce-frontend/public/uploads/

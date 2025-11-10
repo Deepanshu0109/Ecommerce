@@ -1,0 +1,107 @@
+.checkout-page {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  min-height: 80vh;
+  padding: 3rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.checkout-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+/* ===== Empty Cart View ===== */
+.empty-checkout {
+  text-align: center;
+  color: var(--muted-text);
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+}
+
+.back-btn {
+  background-color: var(--primary-color);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius);
+  padding: 0.7rem 1.3rem;
+  font-weight: 500;
+  transition: var(--transition);
+  cursor: pointer;
+}
+
+.back-btn:hover {
+  background-color: var(--accent-hover);
+}
+
+/* ===== Summary Section ===== */
+.checkout-summary {
+  background-color: var(--card-bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+  padding: 2rem 2.5rem;
+  text-align: center;
+  width: 100%;
+  max-width: 450px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.summary-details {
+  margin-bottom: 1.8rem;
+}
+
+.summary-text {
+  font-size: 1rem;
+  color: var(--muted-text);
+  margin-bottom: 0.5rem;
+}
+
+.summary-total {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+.summary-total span {
+  color: var(--primary-color);
+}
+
+/* ===== Pay Button ===== */
+.pay-btn {
+  background-color: var(--primary-color);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius);
+  padding: 0.9rem 1.6rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  width: 100%;
+}
+
+.pay-btn:hover {
+  background-color: var(--accent-hover);
+  transform: translateY(-1px);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  .checkout-summary {
+    padding: 1.5rem;
+  }
+
+  .checkout-title {
+    font-size: 1.6rem;
+  }
+
+  .pay-btn {
+    padding: 0.8rem 1.2rem;
+  }
+}

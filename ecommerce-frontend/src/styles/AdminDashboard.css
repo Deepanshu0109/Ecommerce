@@ -1,0 +1,121 @@
+.admin-container {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  min-height: 100vh;
+  padding: 3rem 2rem;
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.admin-header h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.primary-btn {
+  background-color: var(--primary-color);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius);
+  padding: 0.6rem 1.2rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.primary-btn:hover {
+  background-color: var(--accent-hover);
+  transform: translateY(-1px);
+}
+
+/* ===== Table Styling ===== */
+.table-wrapper {
+  overflow-x: auto;
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+  padding: 1.5rem;
+}
+
+.product-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.product-table th,
+.product-table td {
+  padding: 0.8rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.product-table th {
+  background-color: #f0f1f3;
+  color: var(--text-color);
+  font-weight: 600;
+}
+
+.product-table tr:hover {
+  background-color: #f9fafb;
+  transition: var(--transition);
+}
+
+.action-buttons {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.edit-btn,
+.delete-btn {
+  border: none;
+  border-radius: var(--radius);
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: var(--transition);
+}
+
+.edit-btn {
+  background-color: #e7f0ff;
+  color: var(--primary-color);
+}
+
+.edit-btn:hover {
+  background-color: #d4e3ff;
+}
+
+.delete-btn {
+  background-color: #ffeaea;
+  color: #e14b4b;
+}
+
+.delete-btn:hover {
+  background-color: #ffd7d7;
+}
+
+.loading-text {
+  text-align: center;
+  color: var(--muted-text);
+  margin-top: 2rem;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .admin-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .product-table th,
+  .product-table td {
+    font-size: 0.85rem;
+    padding: 0.6rem;
+  }
+}
